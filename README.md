@@ -1,20 +1,21 @@
 # Social Links Profile
 
-A responsive social-links profile page built as a Frontend Mentor challenge. The page presents a profile identity, location, short introduction, and a collection of social links in a compact card layout.
+A responsive profile-card project based on a Frontend Mentor challenge. It demonstrates a compact profile layout, locally hosted Inter typography, and social-platform labels.
 
 ## Features
 
-- Responsive profile card for mobile and desktop
-- Custom Inter typography using locally hosted font files
-- Interactive social-link states
-- Accessible semantic links and focus states
-- Lightweight static implementation
+- Responsive profile card for mobile and desktop widths
+- Locally hosted Inter variable font
+- Semantic page structure and accessible profile image text
+- Visible keyboard focus for attribution links
+- Social labels shown as disabled placeholders until profile URLs are supplied
+- Reduced-motion preference support
 
 ## Tech Stack
 
 - HTML
 - CSS
-- Inter font
+- Inter variable font
 
 ## Getting Started
 
@@ -27,6 +28,10 @@ python -m http.server 8000
 ```
 
 Open `http://localhost:8000`.
+
+## Social Links
+
+The source design includes GitHub, Frontend Mentor, LinkedIn, Twitter, and Instagram labels, but the original project did not include destination URLs. They are intentionally displayed as inactive placeholders rather than linking to unrelated or invented profiles. Add the correct profile URLs before enabling them.
 
 ## Project Structure
 
